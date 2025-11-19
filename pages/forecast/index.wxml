@@ -1,0 +1,47 @@
+<view class="forecast-page">
+  <view class="segment">
+    <block wx:for="{{segments}}" wx:key="name">
+      <view class="segment-item {{item.active ? 'segment-item--active' : ''}}" data-index="{{index}}" bindtap="switchSegment">{{item.name}}</view>
+    </block>
+  </view>
+
+  <view class="section-card">
+    <view class="section-title">AI 预测师</view>
+    <scroll-view scroll-x="true" class="experts-scroll">
+      <block wx:for="{{experts}}" wx:key="name">
+        <view class="expert-chip">
+          <image class="expert-avatar" src="{{item.avatar}}" mode="aspectFill" />
+          <text class="expert-name">{{item.name}}</text>
+          <text class="expert-streak">{{item.streak}}</text>
+        </view>
+      </block>
+    </scroll-view>
+  </view>
+
+  <view class="section-card">
+    <view class="tabs">
+      <text class="tab {{activeTab === 'streak' ? 'tab--active' : ''}}" data-type="streak" bindtap="switchTab">连中状态</text>
+      <text class="tab {{activeTab === 'accuracy' ? 'tab--active' : ''}}" data-type="accuracy" bindtap="switchTab">命中率</text>
+    </view>
+    <block wx:for="{{cards}}" wx:key="name">
+      <view class="expert-card">
+        <image class="expert-card__avatar" src="{{item.avatar}}" mode="aspectFill" />
+        <view class="expert-card__body">
+          <view class="expert-card__header">
+            <text class="expert-card__name">{{item.name}}</text>
+            <text class="badge badge--primary">{{item.streak}}</text>
+          </view>
+          <view class="expert-card__desc">{{item.desc}}</view>
+          <view class="expert-card__meta">
+            <text>{{item.match}}</text>
+            <text>浏览 {{item.views}}</text>
+          </view>
+        </view>
+        <view class="expert-card__accuracy">
+          <text class="percent">{{item.accuracy}}</text>
+          <text class="percent-label">准确率</text>
+        </view>
+      </view>
+    </block>
+  </view>
+</view>

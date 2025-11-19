@@ -1,0 +1,27 @@
+{
+    "miniprogramRoot": "",
+    "compileType": "miniprogram",
+    "appid": "wx3dd090e4750b4bf3",
+    "projectname": "sports-ai-demo",
+    "libVersion": "3.11.2",
+    "setting": {
+        "urlCheck": true,
+        "es6": true,
+        "enhance": true,
+        "babelSetting": {
+            "ignore": [],
+            "disablePlugins": [],
+            "outputPath": ""
+        },
+        "condition": false
+    },
+    "packOptions": {
+        "ignore": [],
+        "include": []
+    },
+    "condition": {},
+    "editorSetting": {
+        "tabIndent": "insertSpaces",
+        "tabSize": 4
+    }
+}

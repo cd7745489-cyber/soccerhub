@@ -1,0 +1,65 @@
+page {
+  background: #f6f6f6;
+  color: #333;
+  font-size: 28rpx;
+}
+
+.section-card {
+  background: #fff;
+  border-radius: 24rpx;
+  padding: 32rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 12rpx 30rpx rgba(255, 180, 0, 0.08);
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  margin-bottom: 16rpx;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rpx 16rpx;
+  border-radius: 20rpx;
+  font-size: 22rpx;
+}
+
+.badge--primary {
+  background: #ffedd2;
+  color: #ff9800;
+}
+
+.badge--danger {
+  background: #ffe0e0;
+  color: #ff4d4f;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.scroll-h {
+  white-space: nowrap;
+}
+
+.tab-pill {
+  padding: 12rpx 28rpx;
+  border-radius: 999rpx;
+  margin-right: 16rpx;
+  font-size: 26rpx;
+}
+
+.tab-pill--active {
+  background: #ffb400;
+  color: #fff;
+}
+
+.tab-pill--ghost {
+  background: #fff;
+  color: #999;
+}

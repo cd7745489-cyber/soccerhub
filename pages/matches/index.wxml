@@ -1,0 +1,44 @@
+<view class="match-page">
+  <view class="tab-bar">
+    <block wx:for="{{tabOptions}}" wx:key="name">
+      <view class="tab-item {{item.active ? 'active' : ''}}" data-index="{{index}}" bindtap="handleTab">{{item.name}}</view>
+    </block>
+  </view>
+
+  <view class="sub-tab">
+    <block wx:for="{{subTabs}}" wx:key="name">
+      <text class="sub-item {{item.active ? 'sub-item--active' : ''}}" data-index="{{index}}" bindtap="handleSubTab">{{item.name}}</text>
+    </block>
+  </view>
+
+  <view class="date-bar">
+    <text class="icon">📅</text>
+    <text>{{currentDate}}</text>
+    <view class="date-actions">
+      <text>前一天</text>
+      <text class="divider"></text>
+      <text>后一天</text>
+    </view>
+  </view>
+
+  <view class="match-list">
+    <block wx:for="{{matchList}}" wx:key="id">
+      <view class="match-row">
+        <view class="time">{{item.time}}</view>
+        <view class="teams">
+          <view class="team">
+            <text class="flag">{{item.homeFlag}}</text>
+            <text>{{item.home}}</text>
+          </view>
+          <view class="team">
+            <text class="flag">{{item.awayFlag}}</text>
+            <text>{{item.away}}</text>
+          </view>
+        </view>
+        <view class="score" wx:if="{{item.status === 'finished'}}">{{item.homeScore}} - {{item.awayScore}}</view>
+        <view class="score score--pending" wx:else>未开始</view>
+        <view class="tag">{{item.tag}}</view>
+      </view>
+    </block>
+  </view>
+</view>

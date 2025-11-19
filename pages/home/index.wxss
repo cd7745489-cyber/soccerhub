@@ -1,0 +1,199 @@
+.hero {
+  background: linear-gradient(180deg, #ffb400, #ffcb66);
+  padding: 32rpx;
+  color: #fff;
+}
+
+.hero__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 28rpx;
+  margin-bottom: 24rpx;
+}
+
+.hero__status {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+}
+
+.dot {
+  width: 8rpx;
+  height: 8rpx;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.hero__energy {
+  color: #333;
+}
+
+.energy-title {
+  font-size: 36rpx;
+  font-weight: 600;
+  display: block;
+}
+
+.energy-desc {
+  color: #999;
+  font-size: 24rpx;
+  margin-top: 8rpx;
+  display: block;
+}
+
+.energy-days {
+  display: flex;
+  gap: 16rpx;
+}
+
+.day-pill {
+  background: #fff8ee;
+  border-radius: 24rpx;
+  padding: 12rpx 16rpx;
+  text-align: center;
+  min-width: 110rpx;
+}
+
+.day-pill text:first-child {
+  font-weight: 600;
+  color: #ff8a00;
+}
+
+.day-label {
+  font-size: 20rpx;
+  color: #999;
+  display: block;
+}
+
+.energy-btn {
+  margin-top: 24rpx;
+  background: #ffb400;
+  color: #fff;
+  border-radius: 999rpx;
+}
+
+.content {
+  margin-top: -80rpx;
+  padding: 0 32rpx 32rpx;
+}
+
+.link {
+  font-size: 24rpx;
+  color: #ffb400;
+}
+
+.match-scroll {
+  white-space: nowrap;
+}
+
+.match-card {
+  display: inline-block;
+  width: 300rpx;
+  padding: 24rpx;
+  margin-right: 16rpx;
+  background: #fff7e1;
+  border-radius: 24rpx;
+}
+
+.match-league {
+  font-size: 24rpx;
+  color: #ff8a00;
+}
+
+.match-team {
+  font-size: 30rpx;
+  font-weight: 600;
+  margin: 12rpx 0;
+}
+
+.match-time {
+  color: #666;
+  font-size: 24rpx;
+}
+
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+  margin-bottom: 32rpx;
+}
+
+.command-item {
+  padding: 24rpx 0;
+  border-bottom: 1px solid #f2f2f2;
+}
+
+.command-item:last-child {
+  border-bottom: none;
+}
+
+.command-title {
+  font-size: 32rpx;
+  font-weight: 600;
+}
+
+.command-desc {
+  color: #666;
+  margin-top: 8rpx;
+}
+
+.command-meta {
+  margin-top: 12rpx;
+  color: #999;
+  font-size: 24rpx;
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.news-timeline {
+  border-left: 2px solid #ffe1a9;
+  padding-left: 24rpx;
+}
+
+.news-item {
+  margin-bottom: 24rpx;
+}
+
+.news-time {
+  color: #ff8a00;
+  font-weight: 600;
+}
+
+.news-title {
+  font-size: 30rpx;
+  font-weight: 600;
+}
+
+.news-text {
+  color: #666;
+  margin-top: 4rpx;
+}
+
+.hot-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18rpx 0;
+  border-bottom: 1px solid #f4f4f4;
+}
+
+.hot-item:last-child {
+  border-bottom: none;
+}
+
+.hot-rank {
+  width: 40rpx;
+  color: #ffb400;
+  font-weight: 600;
+}
+
+.hot-name {
+  flex: 1;
+  padding: 0 16rpx;
+}
+
+.hot-heat {
+  color: #999;
+}

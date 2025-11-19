@@ -1,0 +1,105 @@
+<view class="hero">
+  <view class="hero__top">
+    <text class="hero__clock">21:39</text>
+    <view class="hero__status">
+      <text>98%</text>
+      <text class="dot"></text>
+      <text>5G</text>
+    </view>
+  </view>
+  <view class="hero__energy section-card">
+    <view class="flex-between">
+      <view>
+        <text class="energy-title">签到领能量</text>
+        <text class="energy-desc">积累能量可解锁AI预测与对话</text>
+      </view>
+      <view class="energy-days">
+        <block wx:for="{{[1,2,3,4,5,6,7]}}" wx:key="*this">
+          <view class="day-pill">
+            <text>+{{item}}</text>
+            <text class="day-label">第{{item}}天</text>
+          </view>
+        </block>
+      </view>
+    </view>
+    <button class="energy-btn" bindtap="handleSign">立即签到</button>
+  </view>
+</view>
+
+<view class="content">
+  <view class="section-card">
+    <view class="flex-between section-title">
+      <text>热门直播</text>
+      <text class="link">查看更多</text>
+    </view>
+    <scroll-view scroll-x="true" class="match-scroll">
+      <block wx:for="{{liveMatches}}" wx:key="name">
+        <view class="match-card">
+          <view class="match-league">{{item.league}}</view>
+          <view class="match-team">{{item.home}} vs {{item.away}}</view>
+          <view class="match-time">{{item.time}}</view>
+        </view>
+      </block>
+    </scroll-view>
+  </view>
+
+  <view class="section-card">
+    <view class="flex-between section-title">
+      <text>AI指令</text>
+      <text class="link">更多</text>
+    </view>
+    <view class="pill-row">
+      <block wx:for="{{aiTags}}" wx:key="name">
+        <view class="tab-pill {{item.active ? 'tab-pill--active' : 'tab-pill--ghost'}}">{{item.name}}</view>
+      </block>
+    </view>
+    <view class="command-list">
+      <block wx:for="{{commands}}" wx:key="title">
+        <view class="command-item">
+          <view>
+            <view class="command-title">{{item.title}}</view>
+            <view class="command-desc">{{item.desc}}</view>
+          </view>
+          <view class="command-meta">
+            <text class="icon-chat">💬</text>
+            <text>{{item.use}} 次调用</text>
+          </view>
+        </view>
+      </block>
+    </view>
+  </view>
+
+  <view class="section-card">
+    <view class="flex-between section-title">
+      <text>快讯</text>
+      <text class="link">更多</text>
+    </view>
+    <view class="news-timeline">
+      <block wx:for="{{news}}" wx:key="title">
+        <view class="news-item">
+          <view class="news-time">{{item.time}}</view>
+          <view class="news-body">
+            <view class="news-title">{{item.title}}</view>
+            <view class="news-text">{{item.content}}</view>
+          </view>
+        </view>
+      </block>
+    </view>
+  </view>
+
+  <view class="section-card">
+    <view class="flex-between section-title">
+      <text>热搜榜</text>
+      <text class="link">更新于 20:00</text>
+    </view>
+    <view class="hot-list">
+      <block wx:for="{{hotList}}" wx:key="name">
+        <view class="hot-item">
+          <text class="hot-rank">{{index + 1}}</text>
+          <text class="hot-name">{{item.name}}</text>
+          <text class="hot-heat">{{item.heat}}</text>
+        </view>
+      </block>
+    </view>
+  </view>
+</view>

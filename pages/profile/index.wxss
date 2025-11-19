@@ -1,0 +1,98 @@
+.profile-page {
+  padding: 32rpx;
+}
+
+.profile-header {
+  background: linear-gradient(135deg, #ffb400, #ffda7d);
+  border-radius: 24rpx;
+  color: #fff;
+  padding: 32rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24rpx;
+}
+
+.phone {
+  font-size: 36rpx;
+  font-weight: 600;
+  display: block;
+}
+
+.desc {
+  font-size: 24rpx;
+  opacity: 0.8;
+}
+
+.vip-card {
+  background: #fff3e3;
+  border-radius: 24rpx;
+  padding: 32rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24rpx;
+}
+
+.vip-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  display: block;
+}
+
+.vip-desc {
+  color: #ff8a00;
+  font-size: 24rpx;
+}
+
+.vip-btn {
+  background: #ffb400;
+  color: #fff;
+  border-radius: 999rpx;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  background: #fff;
+  border-radius: 24rpx;
+  padding: 24rpx;
+  margin-bottom: 24rpx;
+}
+
+.stat-item {
+  flex: 1;
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 40rpx;
+  font-weight: 600;
+  display: block;
+}
+
+.stat-label {
+  color: #999;
+  font-size: 24rpx;
+}
+
+.tool-list {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 16rpx;
+}
+
+.tool-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.tool-icon {
+  font-size: 40rpx;
+}
+
+.tool-name {
+  color: #666;
+}
